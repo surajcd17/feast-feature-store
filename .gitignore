@@ -1,0 +1,20 @@
+# Feast local artifacts & stores
+feature_repo/data/online_store.db
+feature_repo/data/registry.db
+*.db
+*.db-shm
+*.db-wal
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
